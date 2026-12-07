@@ -1,0 +1,12 @@
+{
+  "name": "AI Traveler Chat",
+  "short_name": "AI Chat",
+  "lang": "en",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "icons": [
+    { "src": "/assets/avatar.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="AI traveler">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a8d8d8"/><stop offset="1" stop-color="#54798b"/></linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="64" fill="url(#sky)"/>
+  <circle cx="64" cy="49" r="25" fill="#f2cfaa"/>
+  <path d="M39 47c2-23 47-32 53 0-10-8-19-11-29-10-8 1-16 5-24 10" fill="#35434c"/>
+  <path d="M22 118c3-28 18-43 42-43s39 15 42 43" fill="#e6ece4"/>
+  <path d="M50 55h2m24 0h2" stroke="#35434c" stroke-linecap="round" stroke-width="4"/>
+  <path d="M57 66c5 4 10 4 15 0" fill="none" stroke="#a65f53" stroke-linecap="round" stroke-width="3"/>
+</svg>

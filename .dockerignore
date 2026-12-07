@@ -1,0 +1,15 @@
+*
+!Dockerfile
+!package.json
+!package-lock.json
+!index.html
+!vite.config.*
+!public/**
+!src/**
+!server/**
+!migrations/**
+!scripts/**
+!docs/**
+!specs/**
+!tests/**
+!.env.example
